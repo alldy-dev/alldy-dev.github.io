@@ -109,6 +109,8 @@ const translations = {
         'projects.text_06': 'Consome a API ViaCEP para buscar o endereço pelo CEP ou pela UF, cidade e rua, com fetch, JSON e tratamento de erros.',
         'projects.text_07': 'Buscador de Clima com API',
         'projects.text_08': 'Aplicação que mostra a temperatura e o clima atual de qualquer cidade, usando duas APIs do Open-Meteo (geolocalização e previsão do tempo), com tratamento de erros.',
+        'projects.text_09': 'Busca de CEP dos EUA com API',
+        'projects.text_10': 'Consome a API Zippopotam.us para buscar cidade, estado e coordenadas a partir de um ZIP code americano, com validação por expressão regular e tratamento de erros.',
 
         //Contatos
         'contact.text_01': 'Contato',
@@ -170,6 +172,8 @@ const translations = {
         'projects.text_06': 'Consume la API ViaCEP para buscar la dirección por código postal o por estado, ciudad y calle, con fetch, JSON y manejo de errores.',
         'projects.text_07': 'Buscador del Clima con API',
         'projects.text_08': 'Aplicación que muestra la temperatura y el clima actual de cualquier ciudad, usando dos APIs de Open-Meteo (geolocalización y pronóstico del tiempo), con manejo de errores.',
+        'projects.text_09': 'Búsqueda de código postal de EE. UU. con API',
+        'projects.text_10': 'Consume la API Zippopotam.us para buscar ciudad, estado y coordenadas a partir de un código postal estadounidense, con validación mediante expresiones regulares y manejo de errores.',
 
         //Contactos
         'contact.text_01': 'Contacto',
@@ -232,6 +236,8 @@ const translations = {
         'projects.text_06': 'Uses the ViaCEP API to find addresses by ZIP code or by state, city and street, with fetch, JSON and error handling.',
         'projects.text_07': 'Weather Search with API',
         'projects.text_08': 'App that shows the current temperature and weather of any city, using two Open-Meteo APIs (geocoding and forecast), with error handling.',
+        'projects.text_09': 'US ZIP Code Finder with API',
+        'projects.text_10': 'Uses the Zippopotam.us API to find the city, state and coordinates for a US ZIP code, with regular expression validation and error handling.',
 
         //Contacts
         'contact.text_01': 'Contacts',
